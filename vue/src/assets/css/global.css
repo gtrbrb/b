@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+
+body {
+    font-size: 14px;
+    /* 全局背景改为极淡的冷灰 */
+    background-color: #f5f7f9; 
+    /* 全局主文字：清晰的深灰 */
+    color: #333; 
+}
+
+a {
+    text-decoration: none;
+    /* 主色调改为专业湖蓝 */
+    color: #00A3A3; 
+    transition: all 0.2s ease;
+}
+
+a:hover {
+    /* 悬浮时变成稍亮的蓝 */
+    color: #33B5B5; 
+}
+
+::selection {
+    /* 选中色也改为蓝色系 */
+    background: #B2E0E0;
+    color: #fff;
+}
+
+/* 全局滚动条美化（蓝色系） */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #00A3A3;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-track {
+    background-color: #f0f5f5;
+}

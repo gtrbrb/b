@@ -1,0 +1,179 @@
+.manager-container {
+    background-color: #f5f7f9;
+    min-height: 100vh;
+}
+
+.manager-header {
+    display: flex;
+    height: 50px;
+    line-height: 50px;
+    /* 顶部湖蓝渐变背景 */
+    background: linear-gradient(135deg, #00A3A3 0%, #008787 100%);
+    box-shadow: 0 2px 10px rgba(0, 163, 163, 0.2);
+    position: relative;
+    z-index: 10;
+}
+
+.manager-header-left {
+    width: 200px;
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.manager-header-left img {
+    width: 30px;
+    height: 30px;
+}
+
+.manager-header-left .title {
+    flex: 1;
+    margin-left: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff; 
+    letter-spacing: 1px;
+}
+
+.manager-header-center {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.manager-header-right {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* ================= 核心：头像区域的 Flex 布局 ================= */
+.manager-header-right .avatar {
+    display: flex;
+    align-items: center;
+    padding-right: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+/* 头像图片样式：圆形、带光圈边框 */
+.manager-header-right .avatar img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.4); 
+    object-fit: cover;
+}
+
+/* 名字样式 */
+.manager-header-right .avatar .name {
+    color: #fff; 
+    font-weight: 500;
+}
+/* ========================================================= */
+
+.manager-main {
+    display: flex;
+}
+
+.manager-main-left {
+    width: 200px;
+    min-height: calc(100vh - 50px);
+    background-color: #fff;
+    border-right: 1px solid #eaeaea;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.01);
+    z-index: 9;
+}
+
+.manager-main-right {
+    flex: 1;
+    width: 0;
+    padding: 20px;
+}
+
+/* 优雅的悬浮浮起光晕（组件卡片） */
+.manager-main-right .search,
+.manager-main-right .operation,
+.manager-main-right .table,
+.card {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1);
+    color: #333; 
+}
+
+.manager-main-right .search:hover,
+.manager-main-right .operation:hover,
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 163, 163, 0.15); 
+}
+
+.manager-main-right .table .pagination {
+    margin-top: 15px;
+}
+
+/* 侧边栏菜单样式优化 */
+.el-menu {
+    border-right: none !important;
+}
+
+.el-menu-item, .el-submenu__title {
+    border-radius: 0;
+    margin: 0;
+    height: 48px !important;
+    line-height: 48px !important;
+    transition: all 0.2s ease !important;
+    color: #555; 
+}
+
+/* 选中的菜单：左侧蓝色粗边框 + 极淡的蓝底 */
+.el-menu-item.is-active {
+    background-color: #e6f7f7 !important; 
+    color: #00A3A3 !important; 
+    font-weight: bold;
+    border-left: 4px solid #00A3A3; 
+    box-shadow: none; 
+}
+
+.el-menu-item:hover, .el-submenu__title:hover {
+    background-color: #f0f7f7 !important;
+    color: #00A3A3 !important;
+    transform: none; 
+}
+
+.el-submenu__icon-arrow {
+    margin-top: -5px;
+}
+
+/* 面包屑在深色头部背景下的颜色适配（反白） */
+.el-breadcrumb {
+    margin-left: 15px;
+}
+.el-breadcrumb__inner {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+.el-breadcrumb__item:last-child .el-breadcrumb__inner {
+    font-weight: bold;
+    color: #fff !important; 
+}
+.el-breadcrumb__separator {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.el-dropdown-menu {
+    margin-top: 5px !important;
+}
+
+/* 表格头部统一使用主题色 */
+th.el-table__cell {
+    background-color: #e6f7f7 !important;
+    color: #00A3A3 !important; 
+    font-weight: 600;
+}
